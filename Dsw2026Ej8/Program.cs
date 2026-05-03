@@ -4,7 +4,11 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            ProductHelper prueba = new ProductHelper();
+            string resultado = prueba.ObtenerEtiquetaProducto(12345, "Arroz Gallo", 2500.50m);
+            Console.WriteLine(resultado);
+
+            
         }
     }
 }
