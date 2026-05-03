@@ -35,12 +35,18 @@
             //Console.WriteLine($"Caso 4 (null, null, null): {res4}");
 
             //PROBLEMA 5, EJEMPLO
-            Problema5 p5 = new Problema5();
-            Sale minorista = new RetailSale { Importe = 1000 };
-            Console.WriteLine($"Venta Minorista: {p5.ObtenerImporteFinal(minorista)}");
-            Sale mayorista = new WholesaleSale { Importe = 1000 };
-            Console.WriteLine($"Venta Mayorista: {p5.ObtenerImporteFinal(mayorista)}");
+            //Problema5 p5 = new Problema5();
+            //Sale minorista = new RetailSale { Importe = 1000 };
+            //Console.WriteLine($"Venta Minorista: {p5.ObtenerImporteFinal(minorista)}");
+            //Sale mayorista = new WholesaleSale { Importe = 1000 };
+            //Console.WriteLine($"Venta Mayorista: {p5.ObtenerImporteFinal(mayorista)}");
 
+            //PROBLEMA 6, EJEMPLO
+            Problema6 p6 = new Problema6();
+            string ejemplo = "ab 123 x ";
+            Console.WriteLine($"Original: '{ejemplo}'");
+            Console.WriteLine($"Normalizado: {p6.NormalizarCodigoProducto(ejemplo)}");
+            Console.WriteLine($"Prueba null: {p6.NormalizarCodigoProducto(null)}");
         }
     }
 }
